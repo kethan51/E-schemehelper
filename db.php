@@ -1,9 +1,9 @@
 <?php
 
 $host = "sql104.byetcluster.com";
-$user = "if0_41878975";
-$password = "justsake50@52";
-$database = "if0_41878975_Schemehelper";
+$user = "";
+$password = "";
+$database = "";
 
 $conn = mysqli_connect($host, $user, $password, $database);
 
